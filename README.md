@@ -7,7 +7,7 @@ With expertise in both frontend and backend technologies, I love exploring innov
 
 ## About Me 🌟 
 
-📱 Web and Mobile Website and Application Development
+💻 Web and Mobile Website and Application Development
 
 ⚙️ Developing server-side endpoints for seamless API integration
 
