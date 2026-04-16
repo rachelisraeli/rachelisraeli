@@ -7,13 +7,15 @@ With expertise in both frontend and backend technologies, I love exploring innov
 
 ## About Me 🌟 
 
-💻 Full Stack Developer
-
 📱 Web and Mobile Website and Application Development
 
 ⚙️ Developing server-side endpoints for seamless API integration
 
-👥 Part of the development team for an application build with React Native, Node.js, and Strapi
+👥 Part of the development team for an website build with React, Node.js
+
+🤖 Improving the use of AI tools as part of the development process
+
+📱 Practical experience in mobile application development with React Native, Node.js and Strapi.
 
 
 ## Technologies & Tools 🛠️  
