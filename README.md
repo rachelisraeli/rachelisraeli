@@ -1,22 +1,22 @@
 # Rachel Israeli
 
-##### Full Stack Developer | React · Node.js · TypeScript
+#### Full Stack Developer | React · Node.js · TypeScript
 
 Full Stack Developer experienced in building web and mobile applications, working across frontend and backend development.
 
 Currently working with React, Node.js, TypeScript, and PostgreSQL, with a focus on building maintainable solutions and developing efficient development workflows using AI tools.
 
-### Tech Stack
+### ⚒️ Tech Stack
 
-*Frontend:* React, React Native, JavaScript, TypeScript
+**Frontend:** React, React Native, JavaScript, TypeScript
 
-*Backend:* Node.js, Express, REST APIs
+**Backend:** Node.js, Express, REST APIs
 
-*Database:* PostgreSQL, MySQL
+**Database:** PostgreSQL, MySQL
 
-*Tools & AI:* Git, GitHub, GitHub Copilot, claude code, MCP
+**Tools & AI:** Git, GitHub, GitHub Copilot, claude code, MCP
 
-### What I Do
+### 💻 What I Do
 
 - Develop end-to-end features across frontend and backend
 
